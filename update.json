@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "1.3.0",
-  "url": "https://raw.githubusercontent.com/devaxious/gitstudio-updates/main/GitHubStudio-1.3.0.apk",
-  "size": 79347,
-  "notes": "جديد:\n• زرار \"معاينة المشروع\" بيفتح موقع HTML/CSS/JS جوه التطبيق بالصور والستايل.\n• زرار \"شغّله على Codespaces\" بيفتح GitHub في المتصفح ويشغّل المشروع هناك."
+  "versionCode": 16,
+  "versionName": "1.3.1",
+  "url": "https://raw.githubusercontent.com/devaxious/gitstudio-updates/main/GitHubStudio-1.3.1.apk",
+  "size": 83443,
+  "notes": "المعاينة بقت بتنزّل ملفات المشروع على الجهاز الأول مع علامة تحميل وعدد الملفات، وبعدها بتفتح الموقع من الملفات المحلية بسرعة. ولما تخرج من المعاينة الملفات بتتمسح. ولو مصدر فشل بيتم التحويل لمصدر تاني لوحده."
 }
