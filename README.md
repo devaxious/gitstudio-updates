@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/devaxious/gitstudio-updates"><img alt="Version" src="https://img.shields.io/badge/version-1.6.0-2f81f7?style=for-the-badge"></a>
+  <a href="https://github.com/devaxious/gitstudio-updates"><img alt="Version" src="https://img.shields.io/badge/version-1.9.5-2f81f7?style=for-the-badge"></a>
   <img alt="Android" src="https://img.shields.io/badge/android-7.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white">
   <img alt="Size" src="https://img.shields.io/badge/size-130%20KB-8957e5?style=for-the-badge">
   <img alt="Arabic" src="https://img.shields.io/badge/Arabic-RTL-d29922?style=for-the-badge">
@@ -43,7 +43,7 @@
 
 ## ⬇️ التنزيل
 
-آخر نسخة: **1.6.0** · الحجم: **130 KB** · أندرويد **7.0+**
+آخر نسخة: **1.5.9** · الحجم: **130 KB** · أندرويد **7.0+**
 
 **[نزّل من هنا](https://github.com/devaxious/gitstudio-updates)**
 
